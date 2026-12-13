@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NEXORA — The Everything OS</title>
+<meta name="description" content="NEXORA is one intelligent platform for your computer, AI assistant, apps, productivity and automation." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="glow glow-a" aria-hidden="true"></div>
+<div class="glow glow-b" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#top" class="brand">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5l16 14V5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+    <span class="brand-name">NEXORA</span>
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#demo">Prototype</a>
+    <a href="#problem">Problem</a>
+    <a href="#features">Core</a>
+    <a href="#model">Model</a>
+    <a href="#decision">Decision</a>
+  </nav>
+  <a href="#demo" class="btn btn-small btn-primary">Enter NEXORA</a>
+</header>
+
+<main id="top">
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-badge">
+      <span class="dot"></span>
+      Pre-seed concept · High risk · High potential
+    </div>
+    <h1 class="hero-title">
+      The Everything <span class="grad">OS</span>
+    </h1>
+    <p class="hero-sub">
+      One intelligent platform for your computer, AI assistant, apps,
+      productivity tools and automation. Windows + AI + Android + a personal agent.
+    </p>
+    <div class="hero-cta">
+      <a href="#demo" class="btn btn-primary">Launch the prototype</a>
+      <a href="#decision" class="btn btn-ghost">Make the founder decision</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat"><strong>1</strong><span>Unified interface</span></div>
+      <div class="stat"><strong>6</strong><span>Core modules</span></div>
+      <div class="stat"><strong>0</strong><span>New kernels needed</span></div>
+      <div class="stat"><strong>5</strong><span>Launch phases</span></div>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEM ============ -->
+  <section class="section" id="problem">
+    <div class="section-head">
+      <span class="eyebrow">The problem</span>
+      <h2>Your digital life is scattered across ten tabs.</h2>
+      <p class="section-sub">
+        People pay for, log in to and switch between too many disconnected apps.
+        Every switch costs focus. Every gap costs time.
+      </p>
+    </div>
+    <div class="fragmented" id="fragmented">
+      <div class="frag" data-i="0"><span class="frag-ico">✉</span>Chat</div>
+      <div class="frag" data-i="1"><span class="frag-ico">◫</span>Work</div>
+      <div class="frag" data-i="2"><span class="frag-ico">✦</span>AI</div>
+      <div class="frag" data-i="3"><span class="frag-ico">▤</span>Files</div>
+      <div class="frag" data-i="4"><span class="frag-ico">✓</span>Tasks</div>
+      <div class="frag" data-i="5"><span class="frag-ico">▶</span>Media</div>
+    </div>
+    <p class="frag-note">Six apps. Six logins. Six contexts. One human brain.</p>
+  </section>
+
+  <!-- ============ PROTOTYPE ============ -->
+  <section class="section" id="demo">
+    <div class="section-head">
+      <span class="eyebrow">Phase 1 · Build the illusion</span>
+      <h2>This is NEXORA Core.</h2>
+      <p class="section-sub">
+        A working interactive prototype. Drag the windows. Open the modules from the dock.
+        Click the AI orb for the assistant. Nothing here needs a new kernel.
+      </p>
+    </div>
+
+    <div class="desktop" id="desktop">
+      <div class="desktop-bar">
+        <div class="bar-left">
+          <span class="sys-mark">N</span>
+          <span class="bar-label">NEXORA Core</span>
+        </div>
+        <div class="bar-center">
+          <button class="bar-pill" id="bar-ai">✦ Ask NEXORA</button>
+        </div>
+        <div class="bar-right">
+          <span class="bar-chip" id="clock">--:--</span>
+          <span class="bar-chip">Sync on</span>
+        </div>
+      </div>
+
+      <div class="desktop-wall" id="desktopWall">
+        <div class="wall-copy">
+          <h3>Good evening, founder.</h3>
+          <p>14 tasks unified · 3 automations ran today</p>
+        </div>
+
+        <!-- Windows are injected here -->
+        <div class="win-layer" id="winLayer"></div>
+
+        <!-- AI orb -->
+        <button class="orb" id="orb" aria-label="Open NEXORA AI">
+          <span class="orb-core"></span>
+          <span class="orb-ring"></span>
+        </button>
+
+        <!-- Dock -->
+        <div class="dock" id="dock">
+          <button class="dock-item active" data-app="files" title="Files"><span>▤</span><small>Files</small></button>
+          <button class="dock-item" data-app="ai" title="AI"><span>✦</span><small>AI</small></button>
+          <button class="dock-item" data-app="connect" title="Connect"><span>⧉</span><small>Connect</small></button>
+          <button class="dock-item" data-app="flow" title="Flow"><span>⇄</span><small>Flow</small></button>
+          <button class="dock-item" data-app="cloud" title="Cloud"><span>☁</span><small>Cloud</small></button>
+          <button class="dock-item" data-app="studio" title="Studio"><span>◆</span><small>Studio</small></button>
+        </div>
+      </div>
+    </div>
+    <p class="hint">Tip: drag windows by their title bar. Double-click a title bar to close.</p>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="section" id="features">
+    <div class="section-head">
+      <span class="eyebrow">The solution</span>
+      <h2>Six modules. One platform.</h2>
+      <p class="section-sub">Each module works alone. Together they remove the switching.</p>
+    </div>
+    <div class="features" id="features">
+      <article class="feat">
+        <div class="feat-num">01</div>
+        <h3>NEXORA Core</h3>
+        <p>A unified desktop environment. Windows, files and apps in one shell.</p>
+        <div class="feat-tag">Desktop shell</div>
+      </article>
+      <article class="feat">
+        <div class="feat-num">02</div>
+        <h3>NEXORA AI</h3>
+        <p>An assistant that reads your workflow and acts inside every module.</p>
+        <div class="feat-tag">Personal agent</div>
+      </article>
+      <article class="feat">
+        <div class="feat-num">03</div>
+        <h3>NEXORA Connect</h3>
+        <p>Connect the third-party apps you already use. No migration needed.</p>
+        <div class="feat-tag">Integrations</div>
+      </article>
+      <article class="feat">
+        <div class="feat-num">04</div>
+        <h3>NEXORA Flow</h3>
+        <p>Automate repetitive work with simple triggers and actions.</p>
+        <div class="feat-tag">Automation</div>
+      </article>
+      <article class="feat">
+        <div class="feat-num">05</div>
+        <h3>NEXORA Cloud</h3>
+        <p>Sync files and settings across every device you own.</p>
+        <div class="feat-tag">Sync</div>
+      </article>
+      <article class="feat">
+        <div class="feat-num">06</div>
+        <h3>NEXORA Studio</h3>
+        <p>Build your own mini-apps from blocks. Ship them to the Marketplace.</p>
+        <div class="feat-tag">No-code</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ MODEL ============ -->
+  <section class="section" id="model">
+    <div class="section-head">
+      <span class="eyebrow">Business model</span>
+      <h2>Free to enter. Paid to stay.</h2>
+      <p class="section-sub">Land with the desktop. Expand with AI usage, automation and the marketplace.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="model-table">
+        <thead>
+          <tr><th>Tier</th><th>Model</th><th>What is included</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="tier t-free">NEXORA Free</span></td><td>Free</td><td>Core desktop, 3 connected apps, 1 automation</td></tr>
+          <tr><td><span class="tier t-plus">NEXORA Plus</span></td><td>Subscription</td><td>AI assistant, unlimited flows, 10 GB cloud</td></tr>
+          <tr><td><span class="tier t-pro">NEXORA Pro</span></td><td>Subscription</td><td>Studio, advanced AI agents, priority sync</td></tr>
+          <tr><td><span class="tier t-ent">NEXORA Enterprise</span></td><td>Business licensing</td><td>Admin control, SSO, fleet deployment</td></tr>
+          <tr><td><span class="tier t-mkt">Marketplace</span></td><td>Fees</td><td>15% fee on paid mini-apps and templates</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ RISK ============ -->
+  <section class="section split" id="risk">
+    <div class="panel risk">
+      <span class="eyebrow warn">Why it is risky</span>
+      <ul class="checklist">
+        <li>Competing with established ecosystems.</li>
+        <li>Massive engineering requirements.</li>
+        <li>Expensive infrastructure.</li>
+        <li>Getting users to switch platforms.</li>
+      </ul>
+    </div>
+    <div class="panel upside">
+      <span class="eyebrow good">Why it could be worth it</span>
+      <p>
+        If NEXORA becomes the place where people manage their digital lives,
+        it stops being a productivity app and becomes the platform under all of them.
+      </p>
+      <div class="upside-metric">
+        <span>Reward if it works</span>
+        <strong>Much bigger than a normal app</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STRATEGY ============ -->
+  <section class="section" id="strategy">
+    <div class="section-head">
+      <span class="eyebrow">Launch strategy</span>
+      <h2>Prove the dream before you build the kernel.</h2>
+    </div>
+    <ol class="phases">
+      <li><span class="ph-num">1</span><div><h3>Build the illusion</h3><p>A stunning interactive NEXORA desktop prototype.</p></div></li>
+      <li><span class="ph-num">2</span><div><h3>Build the MVP</h3><p>Launch as a desktop application, not a new kernel-level OS.</p></div></li>
+      <li><span class="ph-num">3</span><div><h3>Go viral</h3><p>A cinematic teaser campaign.</p></div></li>
+      <li><span class="ph-num">4</span><div><h3>Get users</h3><p>Invite-only beta with a waitlist.</p></div></li>
+      <li><span class="ph-num">5</span><div><h3>Expand</h3><p>Integrations, developers and deeper OS capabilities.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- ============ DECISION ============ -->
+  <section class="section decision" id="decision">
+    <div class="section-head">
+      <span class="eyebrow">Your first founder decision</span>
+      <h2>You are the CEO of NEXORA.<br />What is your opening move?</h2>
+      <p class="section-sub">Pick one. You will see the consequence of your choice.</p>
+    </div>
+
+    <div class="choices" id="choices">
+      <button class="choice" data-choice="A">
+        <span class="choice-key">A</span>
+        <h3>Build the actual desktop application</h3>
+        <p>Start with real code. Ship something users can install.</p>
+      </button>
+      <button class="choice" data-choice="B">
+        <span class="choice-key">B</span>
+        <h3>Create a revolutionary AI-powered OS prototype</h3>
+        <p>Swing big. A full AI-native system from day one.</p>
+      </button>
+      <button class="choice" data-choice="C">
+        <span class="choice-key">C</span>
+        <h3>Build a viral website and teaser campaign first</h3>
+        <p>Build the demand, and the audience, before the product.</p>
+      </button>
+      <button class="choice" data-choice="D">
+        <span class="choice-key">D</span>
+        <h3>Build all three simultaneously</h3>
+        <p>Absolute chaos. Maximum surface area. 💀</p>
+      </button>
+    </div>
+
+    <div class="verdict" id="verdict" hidden>
+      <div class="verdict-top">
+        <span class="verdict-pick" id="verdictPick">A</span>
+        <h3 id="verdictTitle">Verdict</h3>
+      </div>
+      <p id="verdictBody"></p>
+      <div class="verdict-meter">
+        <span>Risk</span>
+        <div class="meter"><i id="riskBar"></i></div>
+        <span>Reward</span>
+        <div class="meter"><i id="rewardBar"></i></div>
+      </div>
+      <button class="btn btn-ghost btn-small" id="againBtn">Try another move</button>
+    </div>
+  </section>
+
+  <!-- ============ CTA / WAITLIST ============ -->
+  <section class="section cta" id="join">
+    <div class="cta-card">
+      <h2>NEXORA invite-only beta</h2>
+      <p>Phase 4 starts when the prototype gets its first thousand true believers.</p>
+      <form class="waitlist" id="waitlist" novalidate>
+        <input type="email" id="email" placeholder="you@domain.com" aria-label="Email address" required />
+        <button class="btn btn-primary" type="submit">Request an invite</button>
+      </form>
+      <p class="waitlist-msg" id="waitlistMsg" role="status"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <span class="brand-mark small" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5l16 14V5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+    NEXORA
+  </div>
+  <p>A concept. High risk. High potential.</p>
+  <p class="foot-fine">Prototype only. No real accounts, files or payments.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
